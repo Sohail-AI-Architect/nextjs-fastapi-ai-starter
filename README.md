@@ -2,9 +2,9 @@
 
 # Next.js + FastAPI AI Starter
 
-**Production-grade AI chat foundation for international engineering teams — deployed live on Vercel with FastAPI observability, a hardened API boundary, and a live-verified Groq integration in one typed Next.js + Python stack.**
+**Build an AI chat product with a typed Next.js interface and a FastAPI service that can be inspected independently.**
 
-[![GitHub Actions CI](https://img.shields.io/badge/GitHub_Actions_CI-3%2F3_passing-22C55E?logo=githubactions&logoColor=white)](https://github.com/Sohail-AI-Architect/nextjs-fastapi-ai-starter/actions/workflows/ci.yml)
+[![GitHub Actions CI](https://github.com/Sohail-AI-Architect/nextjs-fastapi-ai-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/nextjs-fastapi-ai-starter/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16.5.3-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.168.5-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-0.30.0-412991?logo=openai&logoColor=white)](https://openai.github.io/openai-agents-python/)
@@ -19,6 +19,12 @@
 </div>
 
 ---
+
+## Try the demo
+
+Run a short chat, then inspect the FastAPI contract and health response. The example integrates Groq using `openai/gpt-oss-120b` and separates browser settings from provider credentials.
+
+[Open the demo](https://nextjs-fastapi-ai-starter.vercel.app) · [Inspect CI runs](https://github.com/Sohail-AI-Architect/nextjs-fastapi-ai-starter/actions)
 
 ## Executive Overview
 
@@ -137,6 +143,26 @@ curl -X POST http://127.0.0.1:8000/chat \
 ```
 
 Interactive OpenAPI documentation is available at `http://127.0.0.1:8000/docs` while the backend runs.
+
+<details>
+<summary>Blank configuration checklist</summary>
+
+Copy only the settings you need into local environment files. Keep credentials outside Git.
+
+| Template | Variable | Local value |
+| --- | --- | --- |
+| [.env.example](.env.example) | `GROQ_API_KEY` | |
+| [.env.example](.env.example) | `BASE_URL` | |
+| [.env.example](.env.example) | `MODEL_NAME` | |
+| [.env.example](.env.example) | `CORS_ORIGINS` | |
+| [.env.example](.env.example) | `CHAT_API_KEY` | |
+| [.env.example](.env.example) | `RATE_LIMIT_REQUESTS` | |
+| [.env.example](.env.example) | `RATE_LIMIT_WINDOW_SECONDS` | |
+| [.env.example](.env.example) | `REQUEST_TIMEOUT_SECONDS` | |
+| [.env.example](.env.example) | `NEXT_PUBLIC_API_URL` | |
+| [.env.example](.env.example) | `NEXT_PUBLIC_CHAT_API_KEY` | |
+
+</details>
 
 ## Quick Start
 
